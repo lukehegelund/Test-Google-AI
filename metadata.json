@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Image Alchemist",
+  "description": "An application to generate abstract art from a number and then edit it using text prompts with the Gemini 2.5 Flash Image model.",
+  "requestFramePermissions": []
+}
